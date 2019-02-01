@@ -11,3 +11,5 @@
 10. (por preguntar sobre contadores.)
 11. la aplicacion debe permitir a los usuarios editar y eliminar sus datos. 
 12. la aplicacion debe permitir a los taxistas crear, editar y eliminar sus datos.
+# Requerimientos no funcionales
+1. 1. el usuario solo puede seleccionar el lugar de destino y de origen de entre sus favoritos o usando el mapa.
