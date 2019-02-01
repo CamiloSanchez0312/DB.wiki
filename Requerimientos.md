@@ -3,7 +3,7 @@
 2. la aplicacion debe permitir que varios taxistas registren el mismo taxi.
 3. la aplicacion debe permitir al taxista actualizar su estado entre disponible y ocupado.
 4. la aplicacion debe permitir al usuario registrarse con su numero telefonico.
-5. la aplicacion debe permitir al usuario varias direcciones como favoritos.
+5. la aplicacion debe permitir al usuario registrar lugares como favoritos.
 6. la aplicacion debe pernitir al usuario que elija su direccion de origen y de destino de entre sus favoritos o usando el mapa.
 7. la aplcacion debe elegir el taxi mas proximo al cliente para realizar el servicio.
 8. la aplicacion debe enviar al usuario toda la informacion pertinente del taxista y el taxi (ej: calificacion, placa, posicion...).
