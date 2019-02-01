@@ -1,7 +1,7 @@
 # Requerimientos funcionales
 1. la aplicacion debe permitir a los taxistas registrarse usando su numero telefonico.
 2. la aplicacion debe permitir que varios taxistas registren el mismo taxi.
-3. la aplicacion debe permitir al taxista actualizar su estado.
+3. la aplicacion debe permitir al taxista actualizar su estado entre disponible y ocupado.
 4. la aplicacion debe permitir al usuario registrarse con su numero telefonico.
 5. la aplicacion debe permitir al usuario varias direcciones como favoritos.
 6. la aplicacion debe pernitir al usuario que elija su direccion de origen y de destino de entre sus favoritos o usando el mapa.
